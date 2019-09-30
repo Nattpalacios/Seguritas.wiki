@@ -12,7 +12,9 @@ Se plantea una herramienta que ayude a los guardias de seguridad a tener un mayo
 Esta herramienta tiene como target a los guardias de seguridad de los edificios. En el día a día de los usuarios, éstos tienen muchas actividades y deben mantener control sobre muchas cosas en su espacio de trabajo, entre éstas están las muchas puertas que puede tener cada piso de un edificio, las cuales estos deben abrir y cerrar en momentos específicos. Esta tarea puede ser complicada debido a que un edificio puede tener muchas puertas y pueden estar asignadas a un solo guardia. Con el fin de facilitar este trabajo, esta herramienta brinda la facilidad de ver de forma global la totalidad de las puertas de un edificio, dándole al usuario visibilidad que no tendría normalmente y poder desempeñar de mejor forma sus labores.
 
 ### Mockups
-
+![](https://raw.githubusercontent.com/Nattpalacios/Seguritas/master/Imagenes/1.PNG)
+![](https://raw.githubusercontent.com/Nattpalacios/Seguritas/master/Imagenes/1.PNG)
+![](https://raw.githubusercontent.com/Nattpalacios/Seguritas/master/Imagenes/1.PNG)
 
 ## Historias de usuario
 
