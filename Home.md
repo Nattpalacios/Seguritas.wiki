@@ -30,4 +30,4 @@ Esta herramienta tiene como target a los guardias de seguridad de los edificios.
 
 ## Historias de usuario
 
-Taiga:
+Taiga: [Backlog](https://tree.taiga.io/project/nattpalacios-seguritas/backlog)
