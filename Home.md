@@ -25,6 +25,7 @@ Esta herramienta tiene como target a los guardias de seguridad de los edificios.
 ![](https://raw.githubusercontent.com/Nattpalacios/Seguritas/master/Imagenes/6.PNG)
 ---------------------------------
 ![](https://raw.githubusercontent.com/Nattpalacios/Seguritas/master/Imagenes/7.PNG)
+---------------------------------
 ![](https://raw.githubusercontent.com/Nattpalacios/Seguritas/master/Imagenes/8.PNG)
 
 ## Historias de usuario
