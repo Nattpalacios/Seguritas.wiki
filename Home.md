@@ -13,11 +13,17 @@ Esta herramienta tiene como target a los guardias de seguridad de los edificios.
 
 ### Mockups
 ![](https://raw.githubusercontent.com/Nattpalacios/Seguritas/master/Imagenes/1.PNG)
+---------------------------------
 ![](https://raw.githubusercontent.com/Nattpalacios/Seguritas/master/Imagenes/2.PNG)
+---------------------------------
 ![](https://raw.githubusercontent.com/Nattpalacios/Seguritas/master/Imagenes/3.PNG)
+---------------------------------
 ![](https://raw.githubusercontent.com/Nattpalacios/Seguritas/master/Imagenes/4.PNG)
+---------------------------------
 ![](https://raw.githubusercontent.com/Nattpalacios/Seguritas/master/Imagenes/5.PNG)
+---------------------------------
 ![](https://raw.githubusercontent.com/Nattpalacios/Seguritas/master/Imagenes/6.PNG)
+---------------------------------
 ![](https://raw.githubusercontent.com/Nattpalacios/Seguritas/master/Imagenes/7.PNG)
 ![](https://raw.githubusercontent.com/Nattpalacios/Seguritas/master/Imagenes/8.PNG)
 
